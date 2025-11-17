@@ -111,7 +111,7 @@ def validate_grade(grade_str):
         raise ValueError(f"Invalid grade: {e}")
 
 
-def validate_category(category_str:str)->str:
+def validate_category(category_str):
     """Validate and return category as uppercase."""
     category = category_str.strip().upper()
     if category in ['FA', 'SA']:
@@ -120,7 +120,7 @@ def validate_category(category_str:str)->str:
         raise ValueError("Category must be 'FA' (Formative) or 'SA' (Summative)")
 
 
-def validate_weight(weight_str:str)->float:
+def validate_weight(weight_str):
     """Validate and return weight as positive float."""
     try:
         weight = float(weight_str)
@@ -172,7 +172,7 @@ def get_assignment_input():
     return Assignment(name, category, grade, weight)
 
 
-def print_summary(calculator: GradeCalculator):
+def print_summary(calculator):
     """Print a formatted summary of all grades and calculations."""
     
     print("\n---RESULTS---")
